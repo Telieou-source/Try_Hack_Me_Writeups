@@ -43,13 +43,14 @@ File naming: `TryHackMe - <Room Name> - <Type>.md`
 - [Windows Jump](Walkthroughs/TryHackMe%20-%20Windows%20Jump%20-%20Walkthrough.md)
 - [You're in a Cave](Walkthroughs/TryHackMe%20-%20You%27re%20in%20a%20Cave%20-%20Walkthrough.md)
 
-## Writeups (18)
+## Writeups (19)
 
 - [AD BadSuccessor](Writeups/TryHackMe%20-%20AD%20BadSuccessor%20-%20Writeup.md)
 - [Attacking IIS](Writeups/TryHackMe%20-%20Attacking%20IIS%20-%20Writeup.md)
 - [Azure Hoppity Hop](Writeups/TryHackMe%20-%20Azure%20Hoppity%20Hop%20-%20Writeup.md)
 - [Breaching Active Directory](Writeups/TryHackMe%20-%20Breaching%20Active%20Directory%20-%20Writeup.md)
 - [Credentials Harvesting](Writeups/TryHackMe%20-%20Credentials%20Harvesting%20-%20Writeup.md)
+- [Data Exfiltration](Writeups/TryHackMe%20-%20Data%20Exfiltration%20-%20Writeup.md)
 - [Dead Endpoint](Writeups/TryHackMe%20-%20Dead%20Endpoint%20-%20Writeup.md)
 - [Event Horizon](Writeups/TryHackMe%20-%20Event%20Horizon%20-%20Writeup.md)
 - [Lateral Movement and Pivoting](Writeups/TryHackMe%20-%20Lateral%20Movement%20and%20Pivoting%20-%20Writeup.md)
