@@ -64,6 +64,7 @@ File naming: `TryHackMe - <Room Name> - <Type>.md`
 - [Web Server Attacks (Recon & Misconfiguration)](Writeups/TryHackMe%20-%20Web%20Server%20Attacks%20%28Recon%20%26%20Misconfiguration%29%20-%20Writeup.md)
 - [Zero Tolerance](Writeups/TryHackMe%20-%20Zero%20Tolerance%20-%20Writeup.md)
 
-## Reports (1)
+## Reports (2)
 
 - [Guided Pentest Infrastructure](Reports/TryHackMe%20-%20Guided%20Pentest%20Infrastructure%20-%20Report.md)
+- [Internal](Reports/TryHackMe%20-%20Internal%20-%20Report.md)
