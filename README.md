@@ -10,7 +10,7 @@ Writeups, walkthroughs, and reports for TryHackMe rooms and CTFs.
 
 File naming: `TryHackMe - <Room Name> - <Type>.md`
 
-## Walkthroughs (30)
+## Walkthroughs (31)
 
 - [Biteme](Walkthroughs/TryHackMe%20-%20Biteme%20-%20Walkthrough.md)
 - [BreachBlocker Unlocker](Walkthroughs/TryHackMe%20-%20BreachBlocker%20Unlocker%20-%20Walkthrough.md)
@@ -40,6 +40,7 @@ File naming: `TryHackMe - <Room Name> - <Type>.md`
 - [The Game](Walkthroughs/TryHackMe%20-%20The%20Game%20-%20Walkthrough.md)
 - [The Guestbook](Walkthroughs/TryHackMe%20-%20The%20Guestbook%20-%20Walkthrough.md)
 - [Uranium CTF](Walkthroughs/TryHackMe%20-%20Uranium%20CTF%20-%20Walkthrough.md)
+- [Water Bottle](Walkthroughs/TryHackMe%20-%20Water%20Bottle%20-%20Walkthrough.md)
 - [Windows Jump](Walkthroughs/TryHackMe%20-%20Windows%20Jump%20-%20Walkthrough.md)
 - [You're in a Cave](Walkthroughs/TryHackMe%20-%20You%27re%20in%20a%20Cave%20-%20Walkthrough.md)
 
