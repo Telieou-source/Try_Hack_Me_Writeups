@@ -46,7 +46,7 @@ Reference notes for every room in the event: answers and flags, the commands use
 | 21 | Top of the Stairs (Linux privesc, CVE-2025-32463) | ✅ Complete | root · sudo · owner · vertical · 1.9.15p5 · --chroot · nsswitch.conf · 1.9.17p1 · THM{Priv_escing_to_the_grid} | 2026-12-21 |
 | 22 | Booby-Trapped Invite (Indirect prompt injection) | ✅ Complete | System Prompt · Indirect Prompt Injection · Direct Prompt Injection · THM{1nd1r3ct_1nj3ct10n_pwn3d} | 2026-12-22 |
 | 23 | IAM Home Alone (AWS IAM role chaining) | ✅ Complete | 6 · PowerPlantAuditRole · TechoWasHere99 · PowerPlantOpsRole · THM{th3_f1n4l_sh0wd0wn} | 2026-12-23 |
-| 24 | Merry Christmas, Ya Filthy Animal (Final review game) | ✅ Complete | 4/4 routes locked · 27/27 questions · THM{AOC_2026_C0mpl3t3} (copied from game) | 2026-12-24 |
+| 24 | Merry Christmas, Ya Filthy Animal (Final review game) | ✅ Complete | 4/4 routes locked · 27/27 questions · THM{A0C_2026_C0mpl3t3} | 2026-12-24 |
 
 ## Room Notes
 
@@ -1761,7 +1761,7 @@ temp user (TempUserPolicy) --sts:AssumeRole--> PowerPlantAuditRole --S3 read--> 
 
 | Flag | Note |
 |---|---|
-| `THM{AOC_2026_C0mpl3t3}` | Taken with the game's **Copy flag** button. From the screenshot alone, the `O` in `AOC` could have been a letter or a zero. |
+| `THM{A0C_2026_C0mpl3t3}` | Note the zero in `A0C`. |
 
 **Questions and answers, by route**
 
