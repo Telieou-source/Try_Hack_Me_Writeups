@@ -47,9 +47,10 @@ File naming: `TryHackMe - <Room Name> - <Type>.md`
 - [Windows Jump](Walkthroughs/TryHackMe%20-%20Windows%20Jump%20-%20Walkthrough.md)
 - [You're in a Cave](Walkthroughs/TryHackMe%20-%20You%27re%20in%20a%20Cave%20-%20Walkthrough.md)
 
-## Writeups (19)
+## Writeups (20)
 
 - [AD BadSuccessor](Writeups/TryHackMe%20-%20AD%20BadSuccessor%20-%20Writeup.md)
+- [Advent of Cyber 2026](Writeups/TryHackMe%20-%20Advent%20of%20Cyber%202026%20-%20Writeup.md)
 - [Attacking IIS](Writeups/TryHackMe%20-%20Attacking%20IIS%20-%20Writeup.md)
 - [Azure Hoppity Hop](Writeups/TryHackMe%20-%20Azure%20Hoppity%20Hop%20-%20Writeup.md)
 - [Breaching Active Directory](Writeups/TryHackMe%20-%20Breaching%20Active%20Directory%20-%20Writeup.md)
