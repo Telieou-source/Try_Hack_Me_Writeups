@@ -10,8 +10,9 @@ Writeups, walkthroughs, and reports for TryHackMe rooms and CTFs.
 
 File naming: `TryHackMe - <Room Name> - <Type>.md`
 
-## Walkthroughs (34)
+## Walkthroughs (35)
 
+- [Abusing Windows Internals](Walkthroughs/TryHackMe%20-%20Abusing%20Windows%20Internals%20-%20Walkthrough.md)
 - [Biteme](Walkthroughs/TryHackMe%20-%20Biteme%20-%20Walkthrough.md)
 - [Brains](Walkthroughs/TryHackMe%20-%20Brains%20-%20Walkthrough.md)
 - [BreachBlocker Unlocker](Walkthroughs/TryHackMe%20-%20BreachBlocker%20Unlocker%20-%20Walkthrough.md)
