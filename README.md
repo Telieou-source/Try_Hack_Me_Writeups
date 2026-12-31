@@ -10,7 +10,7 @@ Writeups, walkthroughs, and reports for TryHackMe rooms and CTFs.
 
 File naming: `TryHackMe - <Room Name> - <Type>.md`
 
-## Walkthroughs (36)
+## Walkthroughs (37)
 
 - [Abusing Windows Internals](Walkthroughs/TryHackMe%20-%20Abusing%20Windows%20Internals%20-%20Walkthrough.md)
 - [Biteme](Walkthroughs/TryHackMe%20-%20Biteme%20-%20Walkthrough.md)
@@ -22,6 +22,7 @@ File naming: `TryHackMe - <Room Name> - <Type>.md`
 - [Checkpoint](Walkthroughs/TryHackMe%20-%20Checkpoint%20-%20Walkthrough.md)
 - [Critical Condition](Walkthroughs/TryHackMe%20-%20Critical%20Condition%20-%20Walkthrough.md)
 - [Cypheron](Walkthroughs/TryHackMe%20-%20Cypheron%20-%20Walkthrough.md)
+- [Daily Bugle](Walkthroughs/TryHackMe%20-%20Daily%20Bugle%20-%20Walkthrough.md)
 - [Dead Drop](Walkthroughs/TryHackMe%20-%20Dead%20Drop%20-%20Walkthrough.md)
 - [Domino](Walkthroughs/TryHackMe%20-%20Domino%20-%20Walkthrough.md)
 - [Hammer](Walkthroughs/TryHackMe%20-%20Hammer%20-%20Walkthrough.md)
